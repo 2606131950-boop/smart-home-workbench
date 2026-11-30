@@ -622,19 +622,24 @@ const WEEKS = [
 ];
 
 const RACES = [
-  { name:"CRH 大数据赛", regDate:"2026-08-20", compDate:"2026-09-12", cost:"50元", detail:"1小时线上答题 · Python+数据库", type:"upcoming" },
-  { name:"蓝桥杯 18届", regDate:"2026-12-15", compDate:"2027年4月", cost:"300元", detail:"省赛4月 · 10月起盯官网报名", type:"future" },
-  { name:"NCCCU 省赛", regDate:"2026-11-25", compDate:"2026-11-29", cost:"80元", detail:"Python赛道 · 线上 · 冲省一", type:"future" },
+  { name:"蓝桥杯 18届", regDate:"2026-12-15", compDate:"2027年4月", cost:"300元", detail:"国家A · 省赛4月 · 嵌入式组/C组 · 马上报名！", type:"future" },
   { name:"NCCCU 国赛", regDate:"—", compDate:"2026-12-20", cost:"免费", detail:"省赛晋级后自动参加", type:"future" },
-  { name:"计算机设计大赛", regDate:"2027-03-15", compDate:"2027年4月", cost:"~200元", detail:"物联网赛道 · 用智能家居项��", type:"future" },
+  { name:"计算机设计大赛", regDate:"2027-03-15", compDate:"2027年4月", cost:"~200元", detail:"国家A · 物联网应用赛道 · 用智能家居项目", type:"future" },
+  { name:"物联网设计竞赛（华为）", regDate:"2027-03-15", compDate:"2027年6月", cost:"免费", detail:"国家A · 物联网设计竞赛 · 智能家居项目直接参赛 · 首选", type:"future" },
+  { name:"四川省传感器创新创业大赛", regDate:"—", compDate:"2027年春季", cost:"待定", detail:"四川B · 多传感器系统完美对口 · 等学校通知", type:"future" },
+  { name:"四川省嵌入式设计竞赛", regDate:"—", compDate:"2027年", cost:"待定", detail:"四川B · ESP32 嵌入式项目对口", type:"future" },
+  { name:"四川省大数据采集与分析大赛", regDate:"—", compDate:"2027年", cost:"待定", detail:"四川B · 衔接 CRH 大数据备考方向", type:"future" },
+  { name:"四川省信息安全技术大赛", regDate:"—", compDate:"2027年", cost:"待定", detail:"四川B · 信息安全大作业（HMAC校验）扩展可投", type:"future" },
+  { name:"iCAN 创新创业大赛", regDate:"—", compDate:"2027年", cost:"待定", detail:"国家A · 硬件作品创新创业 · 门槛低", type:"future" },
 ];
 
 const RACE_BUDGET = [
   { item:"✅ 硬件 ESP32 + 传感器（已购）", cost:82.70, status:"spent" },
-  { item:"CRH 大数据赛", cost:50, status:"safe" },
-  { item:"NCCCU", cost:80, status:"safe" },
+  { item:"✅ CRH 大数据赛（已考完）", cost:50, status:"spent" },
+  { item:"✅ NCCCU 省赛（已考完）", cost:80, status:"spent" },
   { item:"蓝桥杯 18届", cost:300, status:"safe" },
   { item:"计算机设计大赛", cost:200, status:"safe" },
+  { item:"川B 赛事预留（传感器/信息安全等）", cost:150, status:"safe" },
 ];
 
 const CHECKLIST = [
@@ -666,7 +671,7 @@ const RESOURCES = [
   { cat:"MySQL 数据库", links:[
     { name:"尚硅谷 MySQL 基础", url:"https://search.bilibili.com/all?keyword=尚硅谷 MySQL", tag:"best" },
     { name:"SQLZoo 练习", url:"https://sqlzoo.net", tag:"" },
-    { name:"��鸟教程 MySQL", url:"https://www.runoob.com/mysql", tag:"" },
+    { name:"菜鸟教程 MySQL", url:"https://www.runoob.com/mysql", tag:"" },
   ]},
   { cat:"Web 前端", links:[
     { name:"菜鸟教程 HTML/CSS/JS", url:"https://www.runoob.com", tag:"" },
@@ -1228,6 +1233,47 @@ document.querySelectorAll(".tab-btn").forEach(btn => {
 // ========== DATA: LOGS ==========
 const LOGS = [
   {
+    date: "2026-11-30",
+    title: "🏆 竞赛选型规划 · 国家A类 + 四川B类榜单筛选 ✅",
+    sections: [
+      {
+        label: "👣 完成事项",
+        items: [
+          "读完《2024全国普通高校大学生竞赛分析报告》榜单（84项）和四川省B类榜单（100项）✅",
+          "结合物联网专业 + 智能家居项目 + 0竞赛经验筛出目标竞赛清单 ✅",
+          "比赛日历板块更新：清掉已考完的 CRH 大数据赛、NCCCU 省赛，新增 7 项目标赛事 ✅",
+          "比赛支出预算更新：CRH/NCCCU 标记已花，新增川B赛事预留 150 元 ✅"
+        ]
+      },
+      {
+        label: "🎯 目标竞赛",
+        items: [
+          "国家A首选：蓝桥杯（12月报名 · 单人刷题拿省奖最稳）",
+          "国家A首选：全国大学生物联网设计竞赛（华为）— 智能家居项目直接参赛",
+          "作品赛备用：计算机设计大赛（物联网应用赛道）、iCAN 创新创业大赛",
+          "四川B广撒网：传感器创新创业大赛、嵌入式设计竞赛、大数据采集与分析、信息安全技术大赛"
+        ]
+      },
+      {
+        label: "📝 要点",
+        items: [
+          "能否报名取决于学校教务处/学院是否组织，需先找负责学科竞赛的老师确认渠道",
+          "蓝桥杯 12 月中旬截止报名，是当前最紧急的事项",
+          "物联网设计竞赛 3 月报名 6 月比，智能家居项目改造即可投入",
+          "四川B类竞争小、拿奖容易，和 A 类赛并行投"
+        ]
+      },
+      {
+        label: "🔜 下一步",
+        items: [
+          "本周找学院老师确认哪些比赛学校能走报名渠道",
+          "蓝桥杯官网报名（预计 300 元报名费）",
+          "寒假开始刷蓝桥杯题（嵌入式组方向）"
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-08-08",
     title: "📅 Day 12 · LED 灯独立控制改造 ✅",
     sections: [
@@ -1608,7 +1654,7 @@ const LOGS = [
         label: "⚡ 踩坑大全（今天的主角）",
         items: [
           "⚠️ GPIO 15 无法上传 → ESP32 启动脚接传感器干扰烧录，换 GPIO 4 解决",
-          "⚠️ GPIO 13 同��问题 → 同样是 strapping pin，不能用",
+          "⚠️ GPIO 13 同理问题 → 同样是 strapping pin，不能用",
           "⚠️ COM3 反复被占（PermissionError）→ 串口监视器和上传不能同时，拔插 USB 释放",
           "⚠️ 上传报 Connecting...... → DHT 程序占着串口，需手动按住 BOOT 强制进烧录",
           "⚠️ 读数 2°C → DHT22 传感器用了 DHT11(11) 代码，改 DHT22(22) 正常",
@@ -1719,7 +1765,7 @@ const LOGS = [
         label: "⚡ 踩坑记录",
         items: [
           "板管理 URL 前面多了 \"1 \" 导致解析失败 → 清空粘贴裸 URL 解决",
-          "下载工具链 GitHub 超时 → 等待自���重试后成功（约10分钟）",
+          "下载工具链 GitHub 超时 → 等待自动重试后成功（约10分钟）",
           "旧版 \"ESP32 Dev Board\" 不存在 → 改选 \"ESP32 Wrover Module\"",
           "Blink 报错 LED_BUILTIN 未定义 → ESP32 不认此宏，全部替换为 GPIO 2",
           "CP2102 驱动文件夹无 exe → 设备管理器手动指定文件夹安装"
