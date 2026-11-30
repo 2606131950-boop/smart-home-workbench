@@ -1,5 +1,5 @@
 // Service Worker for 智能家居工作台 PWA
-const CACHE_NAME = 'smarthome-workbench-v2';
+const CACHE_NAME = 'smarthome-workbench-v3';
 
 // Only cache static assets, NOT HTML
 const STATIC_ASSETS = [
