@@ -814,8 +814,9 @@ function renderRaces() {
 
     // Format the date display - show reg deadline month/day as primary
     const showDate = regDate || new Date(compDateStr);
-    const dayText = String(showDate.getDate()).padStart(2, '0');
-    const monthText = (showDate.getMonth() + 1) + "月";
+    const dateValid = !isNaN(showDate.getTime());
+    const dayText = dateValid ? String(showDate.getDate()).padStart(2, '0') : "?";
+    const monthText = dateValid ? (showDate.getMonth() + 1) + "月" : "待定";
     const dateLabel = regDate ? "报名截止" : "比赛日";
 
     return `
